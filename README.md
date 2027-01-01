@@ -43,6 +43,13 @@ Inside Cursor's agent chat:
 Or install the plugin from its
 [Cursor Marketplace listing](https://cursor.com/marketplace/kapa).
 
+### Automatio
+
+In [Automatio](https://automatio.ai), open **Integrations > MCP**, choose
+**Add by URL**, name it `Kapa`, paste `https://mcp.kapa.ai/mcp`, pick
+**Sign in with the provider (OAuth)** and press **Save and continue**. This
+connects the MCP server only, without the skills.
+
 ### Every other client
 
 Add the MCP server to your client's configuration:
